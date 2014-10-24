@@ -3,30 +3,29 @@
 ## Treiber
 
 ### Linux
-Die folgende Anleitung wurde für Ubuntu 12.04 LTS erstellt und dort getestet.
-Sie ist daher möglicherweise nicht oder nur eingeschränkt auf andere Systeme oder Versionen übertragbar. 
+Die folgende Anleitung wurde für Ubuntu 12.04 LTS erstellt und dort getestet. Sie ist daher möglicherweise nicht oder nur eingeschränkt auf andere Systeme oder Versionen übertragbar. 
 
 Voraussetzungen:
 Zusätzlich zur Standardinstallation werden die folgenden Pakete benötigt:
-* pcscd
-* pcsc-tools
-* libpcsclite-dev
-Diese können per "sudo apt-get install pcscd pcsc-tools libpcsclite-dev" installiert werden.
+* `pcscd`
+* `pcsc-tools`
+* `libpcsclite-dev`
+
+Diese können per `sudo apt-get install pcscd pcsc-tools libpcsclite-dev` installiert werden.
 
 Eigentliche Installation:
 Nach dem Entpacken des Tar-Balls liegt der Treiber im Quellcode vor und muss zunächst noch kompiliert werden.
-Dies geschieht mit Hilfe von "make".
-Die anschließende Installation erfolgt mit "sudo make install".
-Danach lässt sich der Treiber mit "sudo pcscd -d -f" starten.
-Bei Problemen beim Start kann ein vorangegangenes "sudo killall pcscd" möglicherweise helfen.
+Dies geschieht mit Hilfe von `make`.
+Die anschließende Installation erfolgt mit `sudo make install`.
+Danach lässt sich der Treiber mit `sudo pcscd -d -f` starten.
+Bei Problemen beim Start kann ein vorangegangenes `sudo killall pcscd` möglicherweise helfen.
 
 ### Windows:
 Folgt
 
 ## Installation von PersoSim
 
-PersoSim erfordert keine Installation im klassischen Sinne und ist nach dem Entpacken der ZIP-Datei bzw. des Tar-Balls sofort lauffähig.
-Der Start erfolgt betriebssystemabhängig über die PersoSim.exe unter Windows bzw. persosim.sh unter Linux.
+PersoSim erfordert keine Installation im klassischen Sinne und ist nach dem Entpacken der Zip-Datei bzw. des Tar-Balls sofort lauffähig. Der Start erfolgt betriebssystemabhängig über die PersoSim.exe unter Windows bzw. persosim.sh unter Linux.
 
 # Benutzung von PersoSim
 
@@ -35,7 +34,7 @@ Die grafische Benutzeroberfläche von PersoSim gliedert sich grob in 2 verschied
 Bereich 1 stellt die unmittelbare Kommunikation mit dem Simulator dar während Bereich 2 die Benutzeroberfläche des optional eingebundenen virtuellen Kartenlesers darstellt.
 Innerhalb von Bereich 1 erlaubt das Eingabefeld A den Simulator direkt mit Kommandos über die Kommandozeile zu versorgen.
 Dies stellt jedoch nur eine der Möglichkeiten dar den Simulator zu steuern, auf die im Folgenden nur vereinzelt eingegangen wird.
-Eine Liste der verfügbaren Kommandos lässt sich mit dem Kommando "-help" aufrufen.
+Eine Liste der verfügbaren Kommandos lässt sich mit dem Kommando `-help` aufrufen.
 
 Das Textfeld B im Bereich 1 stellt das Log über sämtliche Kommandos an den Simulator sowie dessen Rückmeldungen dazu dar.
 Bereich 2 enthält die Benutzeroberfläche des derzeit aktiven virtuellen Kartenlesers.
@@ -46,7 +45,7 @@ Personalisierungen innerhalb von PersoSim lassen sich sowohl über die Kommandoz
 Wird keine Personalisierung explizit ausgewählt so wird standardmäßig das Profil 1 verwendet.
 
 Laden von Personalisierungen über die Kommandozeile:
-Auf der Kommandozeile lassen sich Personalisierungen einfach über das Kommando "loadperso <Dateiname>" laden.
+Auf der Kommandozeile lassen sich Personalisierungen einfach über das Kommando `loadperso <Dateiname>` laden.
 Alternativ kann statt des Dateinamens auch eine Zahl von 1 bis 10 angegeben werden, die als Abkürzung zu einem der zehn angebotenen Standardprofile dient. Eine genaue Übersicht zu den verfügbaren Standardprofilen und ihren Nummern findet sich unter XXX.
 
 Laden von Personalisierungen über das Menü:

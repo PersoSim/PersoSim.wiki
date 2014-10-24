@@ -24,8 +24,7 @@ Diese können per `sudo apt-get install pcscd pcsc-tools libpcsclite-dev` instal
 Nach dem Entpacken des Tar-Balls liegt der Treiber im Quellcode vor und muss zunächst noch kompiliert werden.
 Dies geschieht mit Hilfe von `make`.
 Die anschließende Installation erfolgt mit `sudo make install`.
-Danach lässt sich der Treiber mit `sudo pcscd -d -f` starten.
-Bei Problemen beim Start kann ein vorangesetztes `sudo killall pcscd` möglicherweise helfen.
+Der TReiber wird beim nächsten Start des PCSC daemon automatisch geladen.
 
 ### Windows:
 Beschreibung folgt

@@ -55,7 +55,7 @@ Personalisierungen innerhalb von PersoSim lassen sich sowohl über die Kommandoz
 
 ### Laden von Personalisierungen über die Kommandozeile:
 Auf der Kommandozeile lassen sich Personalisierungen einfach über das Kommando `loadperso <Dateiname>` laden.
-Alternativ kann statt des Dateinamens auch eine Zahl von 1 bis 10 angegeben werden, die als Abkürzung zu einem der zehn angebotenen Standardprofile dient. Eine genaue Übersicht zu den verfügbaren Standardprofilen und ihren Nummern findet sich unter XXX.
+Alternativ kann statt des Dateinamens auch eine Zahl von 1 bis 10 angegeben werden, die als Abkürzung zu einem der zehn angebotenen Standardprofile dient. Eine genaue Übersicht zu den verfügbaren Standardprofilen und ihren Nummern findet sich unter [PersoSim Profiles](https://github.com/PersoSim/PersoSim/blob/master/HJP_SPEC_PersoSim Profiles_R1.1_20141021.pdf).
 
 ### Laden von Personalisierungen über das Menü:
 Über die grafische Benutzeroberfläche lassen sich beliebige Personalisierungen mit Hilfe des Menüpunktes "Select Personalization" --> "Select perso from File" laden.

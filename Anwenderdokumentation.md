@@ -7,7 +7,7 @@ Um PersoSim im vollen Umfang nutzen zu können, müssen zuerst folgende Komponen
 * Der PersoSim Simulator <add download link>
 
 ## Treiber
-Das Vorgehen für die Installation des Treibers ist betriebssystemabhängig. Im Folgenden wir die Installation für Linux und Windows beschrieben.
+Das Vorgehen für die Installation des Treibers ist betriebssystemabhängig. Im Folgenden wird die Installation für Linux und Windows beschrieben.
 
 ### Linux
 Die folgende Anleitung zur Installation des Treibers unter Linux wurde für Ubuntu 12.04 LTS erstellt und dort getestet. Sie ist daher möglicherweise nicht oder nur eingeschränkt auf andere Systeme oder Versionen übertragbar. 
@@ -34,6 +34,8 @@ Beschreibung folgt
 
 PersoSim erfordert keine Installation im klassischen Sinne und ist nach dem Entpacken der Zip-Datei bzw. des Tar-Balls sofort lauffähig. Der Start erfolgt betriebssystemabhängig über die PersoSim.exe unter Windows bzw. persosim.sh unter Linux.
 
+![gui](https://github.com/PersoSim/PersoSim/blob/master/gui.png)
+
 # Benutzung des PersoSim Simulators
 
 ## Benutzeroberfläche:
@@ -42,11 +44,13 @@ Die grafische Benutzeroberfläche von PersoSim gliedert sich grob in 2 verschied
 ![gui areas](https://github.com/PersoSim/PersoSim/blob/master/gui_areas.png)
 
 Bereich 1 stellt die unmittelbare Kommunikation mit dem Simulator dar während Bereich 2 die Benutzeroberfläche des optional eingebundenen virtuellen Kartenlesers darstellt.
+
 Innerhalb von Bereich 1 erlaubt das Eingabefeld den Simulator direkt mit Kommandos über die Kommandozeile zu versorgen.
 Dies stellt jedoch nur eine der Möglichkeiten dar den Simulator zu steuern, auf die im Folgenden nur vereinzelt eingegangen wird.
 Eine Liste der verfügbaren Kommandos lässt sich mit dem Kommando `-help` aufrufen.
 
 Das Textfeld im Bereich 1 stellt das Log über sämtliche Kommandos an den Simulator sowie dessen Rückmeldungen dazu dar.
+
 Bereich 2 enthält die Benutzeroberfläche des derzeit aktiven virtuellen Kartenlesers.
 Im Falle des Standardlesers ist dies ein Pinpad mit Display, beim Basisleser lediglich eine Textbox und bei deaktiviertem Kartenleser ist der Bereich leer.
 

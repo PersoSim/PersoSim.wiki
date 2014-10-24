@@ -71,6 +71,8 @@ Alternativ kann statt des Dateinamens auch eine Zahl von 1 bis 10 angegeben werd
 In dem sich öffnenden Dateiauswahldialog kann dann eine beliebige Personalisierung als XML-Datei ausgewählt und geladen werden.
 Alternativ kann als Schnellzugriff jedes der zehn angegebenen Standardprofile über einen eigenen Menüpunkt geladen werden. Die entsprechenden Menüpunkte finden sich unter "Select Personalization" --> "Select predefined Perso template".
 
+![gui menu select personalization](https://github.com/PersoSim/PersoSim/blob/master/gui_menu_select_default_personalization.png)
+
 ## Wechseln des verwendeten Lesertyps:
 PersoSim kann innerhalb der grafischen Benutzeroberfläche auch in Verbindung mit einem virtuellen Kartenleser verwendet werden. Zur Auswahl stehen hier sowohl ein Basis- als auch ein Standardleser. 
 Die Auswahl des Lesertyps erfolgt über den Menüpunkt "Reader Type".

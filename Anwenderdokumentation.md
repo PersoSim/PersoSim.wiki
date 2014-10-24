@@ -73,11 +73,15 @@ Alternativ kann als Schnellzugriff jedes der zehn angegebenen Standardprofile ü
 ![gui menu select personalization](https://github.com/PersoSim/PersoSim/blob/master/gui_menu_select_default_personalization.png)
 
 ## Wechseln des verwendeten Lesertyps:
-PersoSim kann innerhalb der grafischen Benutzeroberfläche auch in Verbindung mit einem virtuellen Kartenleser verwendet werden. Zur Auswahl stehen hier sowohl ein Basis- als auch ein Standardleser. 
+Der virtuelle Kartenleser, der im Rahmen von PersoSim genutzt werden kann, kann so konfiguriert werden, dass er verschiedene reale Typen an Kartenlesern simuliert. Zur Auswahl stehen hier sowohl ein Basis- als auch ein Standardleser.
+
+Standardleser verfügen sowohl über ein Display als auch eine Tastatur, über die z.B. Informationen angezeigt und Passwörter eingegeben werden können. Basisleser hingegen sind einfache Geräte ohne Display oder Tastatur.
+
 Die Auswahl des Lesertyps erfolgt über den Menüpunkt "Reader Type".
 
 ![gui menu select reader type](https://github.com/PersoSim/PersoSim/blob/master/gui_menu_reader_type.png)
 
-Wird nach dem Programmstart kein Lesertyp explizit gewählt so ist standardmäßig der Standardleser aktiviert. Über den zusätzlichen Menüpunkt "Disconnect Reader" besteht die Möglichkeit den virtuellen Kartenleser auch gänzlich abzuschalten.
+Wird nach dem Programmstart kein Lesertyp explizit gewählt so wird automatisch der Standardleser aktiviert. Über den zusätzlichen Menüpunkt "Disconnect Reader" besteht für erfahrene Benutzer die Möglichkeit den virtuellen Kartenleser auch gänzlich abzuschalten.
+
 Bitte beachten Sie, dass die Eingabeelemente auf dem Pinpad des Standardlesers nur dann und so lange aktiviert werden wie sie im Rahmen einer Kommunikation mit dem simulierten Ausweis benötigt werden, d.h. zu Programmstart erstmal ohne Funktion sind.
 Sobald eine Eingabe erforderlich ist erscheint auch ein entsprechender Hinweis auf dem Display.

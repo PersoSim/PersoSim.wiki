@@ -1,16 +1,16 @@
-Installation
+# Installation
 
-Installation des Treibers:
+## Treiber
 
-Linux:
+### Linux
 Die folgende Anleitung wurde für Ubuntu 12.04 LTS erstellt und dort getestet.
 Sie ist daher möglicherweise nicht oder nur eingeschränkt auf andere Systeme oder Versionen übertragbar. 
 
 Voraussetzungen:
 Zusätzlich zur Standardinstallation werden die folgenden Pakete benötigt:
-# pcscd
-# pcsc-tools
-# libpcsclite-dev
+* pcscd
+* pcsc-tools
+* libpcsclite-dev
 Diese können per "sudo apt-get install pcscd pcsc-tools libpcsclite-dev" installiert werden.
 
 Eigentliche Installation:
@@ -20,15 +20,15 @@ Die anschließende Installation erfolgt mit "sudo make install".
 Danach lässt sich der Treiber mit "sudo pcscd -d -f" starten.
 Bei Problemen beim Start kann ein vorangegangenes "sudo killall pcscd" möglicherweise helfen.
 
-Windows:
+### Windows:
 Folgt
 
-Installation von PersoSim
+## Installation von PersoSim
 
 PersoSim erfordert keine Installation im klassischen Sinne und ist nach dem Entpacken der ZIP-Datei bzw. des Tar-Balls sofort lauffähig.
 Der Start erfolgt betriebssystemabhängig über die PersoSim.exe unter Windows bzw. persosim.sh unter Linux.
 
-Benutzung von PersoSim
+# Benutzung von PersoSim
 
 Benutzeroberfläche:
 Die grafische Benutzeroberfläche von PersoSim gliedert sich grob in 2 verschiedene Bereiche.

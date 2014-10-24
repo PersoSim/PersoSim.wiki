@@ -1,40 +1,46 @@
+Die nachfolgende Anwenderdokumentation soll dem interessierten Anwender bei der Installation und den ersten Schritten im Umgang mit PersoSim helfen.
+
 # Installation
 
-Um PersoSim im vollen Umfang nutzen zu können, müssen zuerst PersoSim selbst sowie der benötigte virtuelle Kartenleser installiert werden.
+Um PersoSim im vollen Umfang nutzen zu können, müssen zuerst folgende Komponenten installiert werden:
+* Der Treiber für den virtuellen Kartenleser <add downlaod link>
+* Der PersoSim Simulator <add download link>
 
 ## Treiber
-
 Das Vorgehen für die Installation des Treibers ist betriebssystemabhängig. Im Folgenden wir die Installation für Linux und Windows beschrieben.
 
 ### Linux
-Die folgende Anleitung wurde für Ubuntu 12.04 LTS erstellt und dort getestet. Sie ist daher möglicherweise nicht oder nur eingeschränkt auf andere Systeme oder Versionen übertragbar. 
+Die folgende Anleitung zur Installation des Treibers unter Linux wurde für Ubuntu 12.04 LTS erstellt und dort getestet. Sie ist daher möglicherweise nicht oder nur eingeschränkt auf andere Systeme oder Versionen übertragbar. 
 
-Voraussetzungen:
-Zusätzlich zur Standardinstallation werden die folgenden Pakete benötigt:
+#### Voraussetzungen:
+Zusätzlich zur Ubuntu 12.04 LTS Standardinstallation werden die folgenden Pakete benötigt:
 * `pcscd`
 * `pcsc-tools`
 * `libpcsclite-dev`
 
 Diese können per `sudo apt-get install pcscd pcsc-tools libpcsclite-dev` installiert werden.
 
-Eigentliche Installation:
+#### Eigentliche Installation:
 Nach dem Entpacken des Tar-Balls liegt der Treiber im Quellcode vor und muss zunächst noch kompiliert werden.
 Dies geschieht mit Hilfe von `make`.
 Die anschließende Installation erfolgt mit `sudo make install`.
 Danach lässt sich der Treiber mit `sudo pcscd -d -f` starten.
-Bei Problemen beim Start kann ein vorangegangenes `sudo killall pcscd` möglicherweise helfen.
+Bei Problemen beim Start kann ein vorangesetztes `sudo killall pcscd` möglicherweise helfen.
 
 ### Windows:
-Folgt
+Beschreibung folgt
 
-## PersoSim
+## Simulator
 
 PersoSim erfordert keine Installation im klassischen Sinne und ist nach dem Entpacken der Zip-Datei bzw. des Tar-Balls sofort lauffähig. Der Start erfolgt betriebssystemabhängig über die PersoSim.exe unter Windows bzw. persosim.sh unter Linux.
 
-# Benutzung
+# Benutzung des PersoSim Simulators
 
 ## Benutzeroberfläche:
 Die grafische Benutzeroberfläche von PersoSim gliedert sich grob in 2 verschiedene Bereiche.
+
+<add figure>
+
 Bereich 1 stellt die unmittelbare Kommunikation mit dem Simulator dar während Bereich 2 die Benutzeroberfläche des optional eingebundenen virtuellen Kartenlesers darstellt.
 Innerhalb von Bereich 1 erlaubt das Eingabefeld A den Simulator direkt mit Kommandos über die Kommandozeile zu versorgen.
 Dies stellt jedoch nur eine der Möglichkeiten dar den Simulator zu steuern, auf die im Folgenden nur vereinzelt eingegangen wird.
@@ -45,19 +51,26 @@ Bereich 2 enthält die Benutzeroberfläche des derzeit aktiven virtuellen Karten
 Im Falle des Standardlesers ist dies ein Pinpad mit Display, beim Basisleser lediglich eine Textbox und bei deaktiviertem Kartenleser ist der Bereich leer.
 
 ## Laden von Personalisierungen:
-Personalisierungen innerhalb von PersoSim lassen sich sowohl über die Kommandozeile als auch mit Hilfe von Menüpunkten über die grafische Benutzeroberfläche laden.
-Wird keine Personalisierung explizit ausgewählt so wird standardmäßig das Profil 1 verwendet.
+Personalisierungen innerhalb von PersoSim lassen sich sowohl über die Kommandozeile als auch mit Hilfe von Menüpunkten über die grafische Benutzeroberfläche laden. Wird keine Personalisierung explizit ausgewählt so wird standardmäßig das Profil 1 verwendet. Nach dem Laden einer Personalisierung ist diese sofort aktiviert. Praktisch entspricht dies also dem physikalischen Auflegen eines echten Ausweises auf einen Hardwareleser.
 
 ### Laden von Personalisierungen über die Kommandozeile:
 Auf der Kommandozeile lassen sich Personalisierungen einfach über das Kommando `loadperso <Dateiname>` laden.
 Alternativ kann statt des Dateinamens auch eine Zahl von 1 bis 10 angegeben werden, die als Abkürzung zu einem der zehn angebotenen Standardprofile dient. Eine genaue Übersicht zu den verfügbaren Standardprofilen und ihren Nummern findet sich unter XXX.
 
 ### Laden von Personalisierungen über das Menü:
-Über die grafische Benutzeroberfläche lassen sich beliebige Personalisierungen mit Hilfe des Menüpunktes "Select Personalization" --> "Select perso from File" laden. In dem sich öffnenden Dateiauswahldialog kann dann eine beliebige Personalisierung als XML-Datei ausgewählt und geladen werden.
+Über die grafische Benutzeroberfläche lassen sich beliebige Personalisierungen mit Hilfe des Menüpunktes "Select Personalization" --> "Select perso from File" laden.
+
+<add figure>
+
+In dem sich öffnenden Dateiauswahldialog kann dann eine beliebige Personalisierung als XML-Datei ausgewählt und geladen werden.
 Alternativ kann als Schnellzugriff jedes der zehn angegebenen Standardprofile über einen eigenen Menüpunkt geladen werden. Die entsprechenden Menüpunkte finden sich unter "Select Personalization" --> "Select predefined Perso template".
 
 ## Wechseln des verwendeten Lesertyps:
 PersoSim kann innerhalb der grafischen Benutzeroberfläche auch in Verbindung mit einem virtuellen Kartenleser verwendet werden. Zur Auswahl stehen hier sowohl ein Basis- als auch ein Standardleser. 
-Die Auswahl des Lesertyps erfolgt über den Menüpunkt "Reader Type". Wird nach dem Programmstart kein Lesertyp explizit gewählt so ist standardmäßig der Standardleser aktiviert. Über den zusätzlichen Menüpunkt "Disconnect Reader" besteht die Möglichkeit den virtuellen Kartenleser auch gänzlich abzuschalten.
+Die Auswahl des Lesertyps erfolgt über den Menüpunkt "Reader Type".
+
+<add figure>
+
+Wird nach dem Programmstart kein Lesertyp explizit gewählt so ist standardmäßig der Standardleser aktiviert. Über den zusätzlichen Menüpunkt "Disconnect Reader" besteht die Möglichkeit den virtuellen Kartenleser auch gänzlich abzuschalten.
 Bitte beachten Sie, dass die Eingabeelemente auf dem Pinpad des Standardlesers nur dann und so lange aktiviert werden wie sie im Rahmen einer Kommunikation mit dem simulierten Ausweis benötigt werden, d.h. zu Programmstart erstmal ohne Funktion sind.
 Sobald eine Eingabe erforderlich ist erscheint auch ein entsprechender Hinweis auf dem Display.

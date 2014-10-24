@@ -39,14 +39,14 @@ PersoSim erfordert keine Installation im klassischen Sinne und ist nach dem Entp
 ## Benutzeroberfläche:
 Die grafische Benutzeroberfläche von PersoSim gliedert sich grob in 2 verschiedene Bereiche.
 
-<add figure>
+![gui areas](https://github.com/PersoSim/PersoSim/blob/master/gui_areas.png)
 
 Bereich 1 stellt die unmittelbare Kommunikation mit dem Simulator dar während Bereich 2 die Benutzeroberfläche des optional eingebundenen virtuellen Kartenlesers darstellt.
-Innerhalb von Bereich 1 erlaubt das Eingabefeld A den Simulator direkt mit Kommandos über die Kommandozeile zu versorgen.
+Innerhalb von Bereich 1 erlaubt das Eingabefeld den Simulator direkt mit Kommandos über die Kommandozeile zu versorgen.
 Dies stellt jedoch nur eine der Möglichkeiten dar den Simulator zu steuern, auf die im Folgenden nur vereinzelt eingegangen wird.
 Eine Liste der verfügbaren Kommandos lässt sich mit dem Kommando `-help` aufrufen.
 
-Das Textfeld B im Bereich 1 stellt das Log über sämtliche Kommandos an den Simulator sowie dessen Rückmeldungen dazu dar.
+Das Textfeld im Bereich 1 stellt das Log über sämtliche Kommandos an den Simulator sowie dessen Rückmeldungen dazu dar.
 Bereich 2 enthält die Benutzeroberfläche des derzeit aktiven virtuellen Kartenlesers.
 Im Falle des Standardlesers ist dies ein Pinpad mit Display, beim Basisleser lediglich eine Textbox und bei deaktiviertem Kartenleser ist der Bereich leer.
 
@@ -60,7 +60,7 @@ Alternativ kann statt des Dateinamens auch eine Zahl von 1 bis 10 angegeben werd
 ### Laden von Personalisierungen über das Menü:
 Über die grafische Benutzeroberfläche lassen sich beliebige Personalisierungen mit Hilfe des Menüpunktes "Select Personalization" --> "Select perso from File" laden.
 
-<add figure>
+![gui menu select personalization](https://github.com/PersoSim/PersoSim/blob/master/gui_menu_select_personalization.png)
 
 In dem sich öffnenden Dateiauswahldialog kann dann eine beliebige Personalisierung als XML-Datei ausgewählt und geladen werden.
 Alternativ kann als Schnellzugriff jedes der zehn angegebenen Standardprofile über einen eigenen Menüpunkt geladen werden. Die entsprechenden Menüpunkte finden sich unter "Select Personalization" --> "Select predefined Perso template".
@@ -69,7 +69,7 @@ Alternativ kann als Schnellzugriff jedes der zehn angegebenen Standardprofile ü
 PersoSim kann innerhalb der grafischen Benutzeroberfläche auch in Verbindung mit einem virtuellen Kartenleser verwendet werden. Zur Auswahl stehen hier sowohl ein Basis- als auch ein Standardleser. 
 Die Auswahl des Lesertyps erfolgt über den Menüpunkt "Reader Type".
 
-<add figure>
+![gui menu select reader type](https://github.com/PersoSim/PersoSim/blob/master/gui_menu_reader_type.png)
 
 Wird nach dem Programmstart kein Lesertyp explizit gewählt so ist standardmäßig der Standardleser aktiviert. Über den zusätzlichen Menüpunkt "Disconnect Reader" besteht die Möglichkeit den virtuellen Kartenleser auch gänzlich abzuschalten.
 Bitte beachten Sie, dass die Eingabeelemente auf dem Pinpad des Standardlesers nur dann und so lange aktiviert werden wie sie im Rahmen einer Kommunikation mit dem simulierten Ausweis benötigt werden, d.h. zu Programmstart erstmal ohne Funktion sind.

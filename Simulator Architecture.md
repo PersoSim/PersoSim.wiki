@@ -30,9 +30,11 @@ Descending:
 SecureMessaging will retrieve the plain text response APDU stored in the processing data and encrypt and sign it according to the provided crypto parameters and key material. The encrypted and signed response APDU then is written back to the processing data.
 
 ### CommandProcessor
-Marking the top of the ISO 7816-4 implementation's layers the CommandProcessor represents the bridge to the core of TR-03110 specific processing. The CommandProcessor is implemented as a state machine that is entered by calling the "processEvent" method from its "processAscending" method. It is to delegate command APDUs to protocols (potentially) able to process them. Protocols in this context may not only refer to PACE (TR-03110) but also to FileManagment (ISO 7816-4), i.e. any process able to create and assemble a response APDU. They may even be state machines themselves. The functionality of selecting available protocols is specified prior to starting the simulator during personalization.
+Marking the top of the ISO 7816-4 implementation's layers the CommandProcessor represents the bridge to the core of TR-03110 specific processing. It is to delegate command APDUs to protocols (potentially) able to process them, coordinate their succession as well as their initialization and termination. Protocols in this context may not only refer to PACE (TR-03110) but also to FileManagment (ISO 7816-4), i.e. any process able to create and assemble a response APDU. The CommandProcessor is entered by calling the "processEvent" method from its "processAscending" method. 
 
 ## Protocol Processing
+
+Handling of protocols within PersoSim is the sole task of the CommandProcessor layer. The following paragraphs specify the understanding of the term "protocols" used in the context of PersoSim and give a detailed description of their handling by the CommandProcessor.
 
 ### Protocols
 Although only protocols like BAC or PACE usually are considered as "real" protocols, PersoSim's internal architecture maps most of the card's tasks to own protocols. That is why apart from the "real" protocols there also exist "pseudo" protocol implementations e.g. for handling file access or PIN management. If in the context of PersoSim a protocol is not explicitly specified by name or as belonging to either of these two groups, the general term "protocol" may refer to any "pseudo" or "real" protocol.
@@ -42,7 +44,7 @@ Protocols defined and used in the context of PersoSim are:
 * "Pseudo" models: File management, PIN management 
 
 ### CommandProcessor
-The protocols appointed to handling one or more of the card's functionalities are kept in a sorted and priorized list within the CommandProcessor. The list is static and set during the initialization/personalization of the card.
+The CommandProcessor is implemented as a state machine. It keeps the protocols appointed to handling one or more of the card's functionalities in a sorted and priorized list within the CommandProcessor. The list is static and set during the initialization/personalization of the card.
 
 The CommandProcessor generally allows protocols consisting of two or more consecutive APDUs to be interrupted and continued later. At any time there may exist only one active protocol on top of an arbitrarily large number of interrupted protocols. In order to keep track of all currently unfinished protocols the card model keeps a stack containing all protocols that have been started but were prematurely interrupted and hence have not yet been finished.
 

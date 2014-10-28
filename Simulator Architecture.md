@@ -8,7 +8,7 @@ As a result the original application layer itself is subdivided into three (sub-
 The simplified class diagram reflects this design decision: ![Class Diagramm](https://github.com/PersoSim/PersoSim/blob/master/ClassModel.png)  
 On the lowest level PersoSim will communicate with the outside world via Socket interface on APDU level. A separately provided adapter also enables communication on PCSC level. Communication between layers is performed by exchanging processing information also containing the original APDU and is strictly limited to neighboring layers in the direction of processing. 
 
-## Processing Layers
+## Layer Processing
 
 Any APDU PersoSim receives from the underlying Socket interface will enter the simulator through the "processCommand" method of the SocketSimulator. From there it will be provided to the central "process" method of PersoSimKernel. PersoSimKernel will start by creating a new ProcessingData object which will be used for storing and accumulating data or information acquired during ongoing processing. A loop will continue to pass on the processing data upwards layer by layer as parameter to the "processAscending" method of each layer. Whenever a layer has finished processing, the updated processing data is handed back to the loop within the "process" method of PersoSimKernel and on to the next layer. In ascending order processing will be performed first by IOManager then SecureMessaging and finally CommandProcessor. Having passed the processAscending method of CommandProcessor the loop within the "process" method of PersoSimKernel continues to hand the processing data down through all layers in the opposite direction. Instead of calling the "processAscending" method of each layer now the "processDescending" method is called.
 
@@ -32,7 +32,16 @@ SecureMessaging will retrieve the plain text response APDU stored in the process
 ### CommandProcessor
 Marking the top of the ISO 7816-4 implementation's layers the CommandProcessor represents the bridge to the core of TR-03110 specific processing. The CommandProcessor is implemented as a state machine that is entered by calling the "processEvent" method from its "processAscending" method. It is to delegate command APDUs to protocols (potentially) able to process them. Protocols in this context may not only refer to PACE (TR-03110) but also to FileManagment (ISO 7816-4), i.e. any process able to create and assemble a response APDU. They may even be state machines themselves. The functionality of selecting available protocols is specified prior to starting the simulator during personalization.
 
-## Processing protocols
+## Protocol Processing
+
+### Protocols
+Although only protocols like BAC or PACE usually are considered as "real" protocols, PersoSim's internal architecture maps most of the card's tasks to own protocols. That is why apart from the "real" protocols there also exist "pseudo" protocol implementations e.g. for handling file access or PIN management. If in the context of PersoSim a protocol is not explicitly specified by name or as belonging to either of these two groups, the general term "protocol" may refer to any "pseudo" or "real" protocol.
+
+Protocols defined and used in the context of PersoSim are:
+* "Real" models: BAC, PACE, CA, TA, RI
+* "Pseudo" models: File management, PIN management 
+
+### CommandProcessor
 The protocols appointed to handling one or more of the card's functionalities are kept in a sorted and priorized list within the CommandProcessor. The list is static and set during the initialization/personalization of the card.
 
 The CommandProcessor generally allows protocols consisting of two or more consecutive APDUs to be interrupted and continued later. At any time there may exist only one active protocol on top of an arbitrarily large number of interrupted protocols. In order to keep track of all currently unfinished protocols the card model keeps a stack containing all protocols that have been started but were prematurely interrupted and hence have not yet been finished.

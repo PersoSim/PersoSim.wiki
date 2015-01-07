@@ -1,4 +1,4 @@
-We want to reuse excellent work where possible and blend well in the existing infrastructure, therefore we base all our development guidelines on the well established [https://wiki.eclipse.org/Development_Conventions_and_Guidelines Eclipse development guidelines](EDC). These themselves build upon [http://java.sun.com/docs/codeconv/index.html Oracle's Code Conventions for the Java Programming Language](JCC). 
+We want to reuse excellent work where possible and blend well in the existing infrastructure, therefore we base all our development guidelines on the well established [https://wiki.eclipse.org/Development_Conventions_and_Guidelines Eclipse development guidelines] (EDC). These themselves build upon [http://java.sun.com/docs/codeconv/index.html Oracle's Code Conventions for the Java Programming Language] (JCC). 
 
 The following definitions should clarify some of these definitions and fill some holes. Currently we are not aware of anything that contradicts the above mentioned documents, if so we want to use our own definition from this page, but the reason to contradict prior documents should be stated clearly.
 

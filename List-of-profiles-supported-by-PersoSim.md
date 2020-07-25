@@ -1,1 +1,1 @@
-You can find a list of ten profiles supported by PersoSim in the following table: [PersoSim Profiles](https://github.com/PersoSim/PersoSim/blob/master/HJP_SPEC_PersoSim Profiles_R1.1_20141021.pdf). This list specifies ten valid different samples available in the field.
+You can find a list of ten profiles supported by PersoSim in the following table: [PersoSim Profiles](https://github.com/PersoSim/PersoSim/blob/master/PersoSim%20Profiles_R1.2_20150402.pdf). This list specifies ten valid different samples available in the field.
